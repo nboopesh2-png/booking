@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Senthur | Bus Booking & Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-mark">S</div>
+        <span>Shri Senthur</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#booking">Booking</a>
+        <a href="#tours">Tours</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="badge">Elegant Bus Booking & Tourism</div>
+          <h1>Travel with comfort, style, and trust.</h1>
+          <p>
+            Shri Senthur brings premium bus booking and curated tourism packages together in one
+            simple, elegant experience for families, pilgrims, and leisure travelers.
+          </p>
+          <div class="pill-row">
+            <div class="pill">AC & Non-AC Buses</div>
+            <div class="pill">Tamil Nadu Tours</div>
+            <div class="pill">Puducherry Packages</div>
+            <div class="pill">WhatsApp Support</div>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book Bus</button>
+            <button class="btn btn-secondary" onclick="document.getElementById('tours').scrollIntoView({behavior:'smooth'})">Explore Tours</button>
+          </div>
+        </div>
+
+        <div class="hero-card" id="booking">
+          <div class="search">
+            <h3>Search your trip</h3>
+            <div class="form-grid">
+              <div class="field">
+                <label>From</label>
+                <input id="from" placeholder="Puducherry">
+              </div>
+              <div class="field">
+                <label>To</label>
+                <input id="to" placeholder="Madurai">
+              </div>
+              <div class="field">
+                <label>Date</label>
+                <input id="date" type="date">
+              </div>
+              <div class="field">
+                <label>Passengers</label>
+                <select id="passengers">
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5+</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label>Bus Type</label>
+                <select id="busType">
+                  <option>AC Sleeper</option>
+                  <option>Seater</option>
+                  <option>Luxury Coach</option>
+                  <option>Mini Bus</option>
+                </select>
+              </div>
+              <div class="field full">
+                <button class="btn btn-primary" style="width:100%" onclick="searchTrip()">Search Availability</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat"><strong>24/7</strong><span>Support</span></div>
+            <div class="stat"><strong>100+</strong><span>Routes</span></div>
+            <div class="stat"><strong>50k+</strong><span>Happy Travelers</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-title">
+        <div>
+          <h2>Why choose Shri Senthur</h2>
+          <p>A refined, trustworthy travel brand with clear booking flow and premium service presentation.</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="badge">Easy Booking</div>
+          <h3>Simple search flow</h3>
+          <p>Users can search routes, check availability, and move to booking in seconds.</p>
+        </article>
+        <article class="card">
+          <div class="badge">Elegant Design</div>
+          <h3>Premium visual style</h3>
+          <p>Soft colors, classy typography, and spacious layout make the brand feel high-end.</p>
+        </article>
+        <article class="card">
+          <div class="badge">Tour Packages</div>
+          <h3>Travel + tourism</h3>
+          <p>Offer temple tours, weekend trips, family packages, and custom itineraries.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tours">
+      <div class="section-title">
+        <div>
+          <h2>Popular tour ideas</h2>
+          <p>These cards can be linked later to package detail pages or inquiry forms.</p>
+        </div>
+      </div>
+
+      <div class="tour-grid">
+        <div class="tour">
+          <h3>Puducherry Heritage</h3>
+          <p>Weekend city tours, beaches, and French quarter experiences.</p>
+        </div>
+        <div class="tour">
+          <h3>Temple Circuit</h3>
+          <p>Madurai, Rameshwaram, Thanjavur, and Tiruchendur routes.</p>
+        </div>
+        <div class="tour">
+          <h3>Hill Retreat</h3>
+          <p>Kodaikanal, Ooty, and family-friendly scenic getaway packages.</p>
+        </div>
+        <div class="tour">
+          <h3>Custom Tours</h3>
+          <p>Private group trips with tailored pickup and drop options.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title">
+        <div>
+          <h2>Contact</h2>
+          <p>Replace these placeholders with your real phone number, address, and booking details.</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Phone</h3>
+          <p>+91 XXXXX XXXXX</p>
+        </article>
+        <article class="card">
+          <h3>Email</h3>
+          <p>bookings@shrisenthur.com</p>
+        </article>
+        <article class="card">
+          <h3>Location</h3>
+          <p>Gundupālaiyam, Puducherry, India</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Shri Senthur. Bus Booking & Tourism.</footer>
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
